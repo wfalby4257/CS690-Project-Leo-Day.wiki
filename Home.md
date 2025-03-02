@@ -1,26 +1,26 @@
-Scenario: A Day in the Life of Leo
+# Scenario: A Day in the Life of Leo
 
-Morning
+### Morning
 
 Leo wakes up and glances at his phone to check the time. He remembers that he planned to start his day with meditation but realizes he forgot to set a reminder. “I’ll just do it tomorrow,” he tells himself for the third day in a row.
 
-Late Morning
+### Late Morning
 
 At work, Leo chats with his coworker, Mia, who talks about how she’s successfully developed a habit of journaling every evening. “I keep track of my habits in an app,” she says. Leo nods, thinking it sounds useful but worries it might be too much effort.
 
-Lunch
+### Lunch
 
 Over lunch, Leo remembers he wanted to cut back on caffeine. “How many cups of coffee have I had this week?” he wonders, trying to count them in his head. He realizes he doesn’t have a clear way to monitor his progress.
 
-Afternoon
+### Afternoon
 
 While scrolling through social media, Leo sees a post about a fitness challenge. “I should start exercising regularly again,” he thinks. He feels motivated for a moment but quickly loses track of what steps to take first.
 
-Evening
+### Evening
 
 As Leo winds down for the day, he reflects on his goals: meditating, cutting back on coffee, and exercising regularly. “If I had a way to log my habits and track progress, I could stay motivated,” he resolves, determined to create better routines.
 
-**Business Requirement: **
+## Business Requirement:
 
 Create an app that would enable Leo to:
 * Track coffee consumption
