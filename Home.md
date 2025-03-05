@@ -37,6 +37,7 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 [FR2 Buy a Coffee](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/2)
 [FR3 Return coffee count](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/3)
 [FR4 Buy more than one coffee](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/4)
+[FR5 ](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/5)
 * **UC2**: Set Reminders (**High**)
 * * Set date and time reminder should trigger. May have a note with the reminder. List outstanding reminders.
 * **UC3**: Log activity. (**High**)
