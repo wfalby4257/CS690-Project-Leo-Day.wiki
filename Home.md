@@ -33,6 +33,7 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 
 * **UC1**: Track coffee consumption (**High**)
 * * Counts the number of coffees purchased and reports that number plus how much was spent.
+* * [FR1 Set coffee price](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/1)
 * **UC2**: Set Reminders (**High**)
 * * Set date and time reminder should trigger. May have a note with the reminder. List outstanding reminders.
 * **UC3**: Log activity. (**High**)
