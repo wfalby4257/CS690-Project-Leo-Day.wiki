@@ -35,6 +35,7 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 * * Counts the number of coffees purchased and reports that number plus how much was spent.
 * * [FR1 Set coffee price](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/1)
 [FR2 Buy a Coffee](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/2)
+[FR3 Return coffee count](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/3)
 * **UC2**: Set Reminders (**High**)
 * * Set date and time reminder should trigger. May have a note with the reminder. List outstanding reminders.
 * **UC3**: Log activity. (**High**)
