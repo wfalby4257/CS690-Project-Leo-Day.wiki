@@ -46,6 +46,7 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 * * [FR3 Add note](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/8)
 * **UC3**: Log activity. (**High**)
 * * Add notes about activities. List notes.
+[FR1 Add note](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/10)
 * **UC4**: Perform various app housekeeping (**Low**)
 * * Set base coffee price. Clear coffee consumption, reminder and log files.
 
