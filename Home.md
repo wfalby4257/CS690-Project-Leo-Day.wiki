@@ -31,13 +31,13 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 
 ## Use Cases:
 
-* **UC1**: Track coffee consumption
+* **UC1**: Track coffee consumption (**High**)
 * * Counts the number of coffees purchased and reports that number plus how much was spent.
-* **UC2**: Set Reminders
+* **UC2**: Set Reminders (**High**)
 * * Set date and time reminder should trigger. May have a note with the reminder. List outstanding reminders.
-* **UC3**: Log activity.
+* **UC3**: Log activity. (**High**)
 * * Add notes about activities. List notes.
-* **UC4**: Perform various app housekeeping
+* **UC4**: Perform various app housekeeping (**Low**)
 * * Set base coffee price. Clear coffee consumption, reminder and log files.
 
 ## Constraints
