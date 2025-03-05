@@ -41,6 +41,7 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 * * [FR6 Support on-line payments](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/9)
 * **UC2**: Set Reminders (**High**)
 * * Set date and time reminder should trigger. May have a note with the reminder. List outstanding reminders.
+[FR1 Set date and time](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/6)
 * **UC3**: Log activity. (**High**)
 * * Add notes about activities. List notes.
 * **UC4**: Perform various app housekeeping (**Low**)
