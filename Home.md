@@ -27,7 +27,7 @@ Create an app that would enable Leo to:
 * Set reminders
 * Log activities.
 
-In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out with. Someone to have lunch with. Keep his coffee drinking in check. Maybe meditate together at lunch. A partner would provide much more motivation, and guilt, than an app. But for the sake of this course, let's build an app.
+In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out with. Someone to have lunch with. Keep his coffee drinking in check. Maybe meditate together at lunch. A partner would provide much more motivation, and guilt, than an app. Let's build an app anyway.
 
 ## Use Cases:
 
@@ -39,3 +39,8 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 * * Add notes about activities. List notes.
 * **UC4**: Perform various app housekeeping
 * * Set base coffee price. Clear coffee consumption, reminder and log files.
+
+## Constraints
+
+* Use .Net version 8 for development.
+* The UI is a console project.
