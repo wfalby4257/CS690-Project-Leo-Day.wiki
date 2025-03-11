@@ -39,6 +39,7 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 * * [FR4 Buy more than one coffee](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/4)
 * * [FR5 Add date to coffee info](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/5)
 * * [FR6 Support on-line payments](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/9)
+* * [NFR1 Clear reporting](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/16)
 * **UC2**: Set Reminders (**High**)
 * * Set date and time reminder should trigger. May have a note with the reminder. List outstanding reminders.
 * * [FR1 Set date and time](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/6)
@@ -54,6 +55,7 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 * * [FR2 List reminders](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/13)
 * * [FR3 List activity notes](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/13)
 * * [FR4 Delete files](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/15)
+* * [NFR1 Clear reporting](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/16)
 
 ## Constraints
 
