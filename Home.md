@@ -40,15 +40,18 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 * * [FR5 Add date to coffee info](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/5)
 * * [FR6 Support on-line payments](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/9)
 * * [NFR1 Clear reporting](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/16)
+* * [NFR2 Easy to use UI](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/17)
 * **UC2**: Set Reminders (**High**)
 * * Set date and time reminder should trigger. May have a note with the reminder. List outstanding reminders.
 * * [FR1 Set date and time](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/6)
 * * [FR2 Add recurrence count](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/7)
 * * [FR3 Add note](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/8)
+* * [NFR2 Easy to use UI](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/17)
 * **UC3**: Log activity. (**High**)
 * * Add notes about activities. List notes.
 * * [FR1 Add note](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/10)
 * * [FR2 Max character count](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/11)
+* * [NFR2 Easy to use UI](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/17)
 * **UC4**: Perform various app housekeeping (**Low**)
 * * Set base coffee price. Clear coffee consumption, reminder and log files.
 * * [FR1 Set base price](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/12)
@@ -56,6 +59,7 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 * * [FR3 List activity notes](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/13)
 * * [FR4 Delete files](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/15)
 * * [NFR1 Clear reporting](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/16)
+* * [NFR2 Easy to use UI](https://github.com/wfalby4257/CS690-Project-Leo-Day/issues/17)
 
 ## Constraints
 
