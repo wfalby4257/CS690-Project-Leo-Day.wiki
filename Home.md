@@ -65,3 +65,9 @@ In my opinion, Leo doesn't need an app, he needs a partner. Someone to work out 
 
 * Use .Net version 8 for development.
 * The UI is a console project.
+
+## Discussion Points
+
+There is the idea that a UI that forces a user to log on to an application provides some type of data security. That's a stretch. If a user has access to the device, then they have access to the files on that device. Of course, if the operating environment demands that each user logs on to the device, then there likely will be restrictions on what data can be accessed by a particular user. But that has nothing to do will logging on to an application. That's why I did not include a log on in my application. I'm assuming that Leo is using his own device and not a public computer to run this application.
+
+Another question that comes to mind is: How will you decide if the completed project satisfies the business requirement? If the requirement statement views the problem from too high a level, is purposely vague, then the decision is made more difficult. If the statement is detailed and specific, the decision is much easier to make. Of course, that speaks to who creates the requirement, who manages the project and who makes the final decision.
