@@ -6,7 +6,7 @@ The SAD defines what is meant by software architecture. All of the stakeholders 
 
 Constraints may be described here. If there are corporate standards on databases and programming languages, those are described in the SAD.
 
-Obviously, a SAD is created for systems of some significance. Our project is not one of those. I mention software architecture so that we have an understanding of what it is and its value in software development. The software architecture diagram given in the video in lecture 10 is sufficient for our purposes and needs no further elaboration.
+Obviously, a SAD is created for systems of some significance. Our project is not one of those. I mention software architecture so that we have an understanding of what it is and its value in software development. The software architecture diagram shown below should suffice in this instance. It is similar to the one shown in lecture 10. It should be sufficient for our purposes and needs no further elaboration.
 
 ![image](https://github.com/user-attachments/assets/2c92066d-3ec6-49d9-a144-4c1bc7cce3da)
 
