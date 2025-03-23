@@ -31,3 +31,9 @@ This class performs the various file operations.
 
 
 Leo can set the base price for a cup of coffee when he makes the first purchase or use the system default. The app defaults to a count of one cup, unless Leo enters another value. The app creates the Koffee object and passes it to the File handler to be written to the datastore.
+
+## List Koffee Count
+
+![image](https://github.com/user-attachments/assets/00931b1f-637f-4be7-a020-3a14a2f9f154)
+
+In the initial implementation, Leo can ask how many cups of Koffee have I purchased in the last six days. In future iterations, Leo will be able to ask how many lattes have I purchased between these two dates.
