@@ -10,3 +10,10 @@ Obviously, a SAD is created for systems of some significance. Our project is not
 
 ![image](https://github.com/user-attachments/assets/2c92066d-3ec6-49d9-a144-4c1bc7cce3da)
 
+# To Sign-On or Not to Sign-on?
+
+Users sign on to an application for a number of reasons. Protecting the application and its data is the big one. Signing on to an application running on a server makes all kinds of sense. The server uses the sign on credentials to determine access to resources controlled by the server. The server can host many applications and provide services to many users. Generally, it is the application's responsibility to control access to resources within the application. Today, we have servers that host many applications but for a single user - mobile devices. These devices may be shared but that is not common in Western culture. Users sign on to these devices in different ways. This sign-on provides the security protection. There is little need for applications to protect themselves in this environment. That is, if the application is entirely local to the device. If the application accesses remote resources, then a sign on would be required.
+
+After that preamble, I've chosen not to implement a sign-on to the application. My thinking is that this app will run on a mobile device, Leo's cell phone. The app is secured in the manner used by Leo to access his phone.
+
+A fair question is: What does this do to the object model? What is the original object that other objects are connected to? In this instance, the app is the original object. The object diagram will show this in more detail.
