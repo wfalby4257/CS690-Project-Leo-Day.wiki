@@ -37,3 +37,15 @@ Leo can set the base price for a cup of coffee when he makes the first purchase 
 ![image](https://github.com/user-attachments/assets/00931b1f-637f-4be7-a020-3a14a2f9f154)
 
 In the initial implementation, Leo can ask how many cups of Koffee have I purchased in the last six days. In future iterations, Leo will be able to ask how many lattes have I purchased between these two dates.
+
+## Add Log Entry
+
+Leo can add an entry to his log. This is free-form text. The app adds the date/time when the log entry was added.
+
+![image](https://github.com/user-attachments/assets/45f9fb89-df85-4981-ad4e-138c02e73138)
+
+## Add Reminder
+
+Leo adds the trigger date/time, the recurrence count and alert interval. There are system defaults for the count and interval. The app adds the date/time when the reminder was added.
+
+![image](https://github.com/user-attachments/assets/84d20082-e1e4-4be3-90d7-4ee14a91a4a2)
