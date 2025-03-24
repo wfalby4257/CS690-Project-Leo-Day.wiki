@@ -1,6 +1,6 @@
 # Overview
 
-The Prototype shows a Graphical User Interface (GUI). We will implement a console application. That interface will resemble what is shown below. Even that may change as implementation proceeds. Certain portions of this display are due to the tool used to create this Wiki. For instance, lists show as bullet points. They will not be bullet points in the implementation.
+The Prototype shows a Graphical User Interface (GUI). We will implement a console application. That interface will resemble what is shown below. Even that may change as implementation proceeds. Certain portions of this display are due to the tool used to create this Wiki page. For instance, lists show as bullet points. They will not be bullet points in the implementation.
 
 Select one of the following actions:
 * Buy a Koffee
