@@ -62,6 +62,16 @@ This section describes various maintenance functions that makes the app easier t
 
 ![image](https://github.com/user-attachments/assets/daef21e0-53b2-4230-a9b7-7c01942e3a6d)
 
+### List Files
+ 
+The file to list, either the log file or the reminder file, is passed into this function.
 
+![image](https://github.com/user-attachments/assets/16ca8d82-d8bc-4f29-b9ce-f67e04487dbb)
+
+### Delete Files
+
+The file to delete is passed into this function. The special value, "ALL" may be passed in to indicate that both files are to be deleted.
+
+![image](https://github.com/user-attachments/assets/1c90494b-b89d-43ea-ac58-da2804b4048b)
 
 
