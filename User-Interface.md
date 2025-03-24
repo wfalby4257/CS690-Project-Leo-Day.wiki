@@ -108,3 +108,11 @@ Select one of the following options:
 
 If All is selected, both log entry and reminder files are deleted. If Log entries is selected, only the log file is deleted. If Reminders is selected, 
 only the reminder file is deleted.
+
+## Exit
+
+The following message is displayed when **Exit** is selected.
+
+[System response]
+
+Leo has left the building!
