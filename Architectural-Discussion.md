@@ -10,7 +10,7 @@ Obviously, a SAD is created for systems of some significance. Our project is not
 
 ![image](https://github.com/user-attachments/assets/2c92066d-3ec6-49d9-a144-4c1bc7cce3da)
 
-During the design phase, you may discover that the architecture is deficient in some manner. Generally, the SAD is not an iterative document. That is, it is not modified multiple times to get to the final version. A deficiency in the SAD may be caused by incomplete domain knowledge or a misunderstanding of a requirement. When this happens, you may need to revisit the SAD. Take this opportunity to focus on the cause of the problem. Address the issue completely. Verify other portions of the document are correct before preceding to the design phase.
+During the design phase, you may discover that the architecture is deficient in some manner. Generally, once the SAD has gone through its approval cycle, it is not modified during later phases of the project. A deficiency in the SAD may have multiple causes, such as incomplete domain knowledge or a misunderstanding of a requirement. When this happens, revisit the SAD. Take this opportunity to focus on the how, why and what of the deficiency. How was this missed? Why is it important? What should change in the SAD to include it? Address the issue completely. Verify other portions of the document are complete before returning to the design phase.
 
 # To Sign-On or Not to Sign-on?
 
