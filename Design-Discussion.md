@@ -51,3 +51,17 @@ Leo can add an entry to his log. This is free-form text. The app adds the date/t
 Leo adds the trigger date/time, the recurrence count and alert interval. There are system defaults for the count and interval. The app adds the date/time when the reminder was added.
 
 ![image](https://github.com/user-attachments/assets/84d20082-e1e4-4be3-90d7-4ee14a91a4a2)
+
+## Housekeeping
+
+This section describes various maintenance functions that makes the app easier to use.
+
+![image](https://github.com/user-attachments/assets/8eef4607-b66d-470f-81da-bd2497984e6c)
+
+### Set Base Koffee Price
+
+![image](https://github.com/user-attachments/assets/daef21e0-53b2-4230-a9b7-7c01942e3a6d)
+
+
+
+
