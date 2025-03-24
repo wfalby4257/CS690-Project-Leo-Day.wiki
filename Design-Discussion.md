@@ -25,6 +25,8 @@ This class performs the various file operations.
 
 # Activity Diagrams
 
+These diagrams may change during implementation.
+
 ## Buying a Koffee
 
 ![image](https://github.com/user-attachments/assets/72aceae7-38f9-4a89-92ee-bab07f550ee0)
