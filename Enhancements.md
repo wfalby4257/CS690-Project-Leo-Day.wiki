@@ -1,0 +1,7 @@
+This page will grow as development proceeds.
+
+When Leo makes a purchase, the app defaults to a single cup of Koffee. If Leo buys more than one cup of Koffee, he has to make multiple purchases. It might be preferable to enable Leo to say how many cups he wants to purchase. One issue is Koffee selection. This makes sense if all the cups are the same. If not, then Leo must make individual purchases. History will tell us if this is a viable enhancement.
+
+Leo may want a breakdown of the types of Koffee he has purchased. The List Koffee count menu item would need to change to add that ability.
+
+Leo may want to know how much entries are in each file. This will help him decide when to reset them.
