@@ -8,6 +8,6 @@ This page will change as the design is refined and development proceeds. I want 
 
 1. If each Koffee selection is a different price, then the Base Koffee price file will morph into a file that contains the price for each selection.
 
-1. Limit the length of notes to 255 characters. Don't know how to warn Leo that he is approaching the limit in a console app. Looks like truncation is the final solution.
+1. Limit the length of notes to 255 characters. Don't know how to warn Leo that he is approaching the limit in a console app. Looks like truncation is the final solution. Update Prompt to say what the limit is. Provide System response if note is truncated.
 
 1. Store data securely. Look to encryption.
