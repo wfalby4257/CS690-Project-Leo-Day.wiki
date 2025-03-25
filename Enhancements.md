@@ -7,3 +7,5 @@ Leo may want a breakdown of the types of Koffee he has purchased. The List Koffe
 Leo may want to know how many entries are in each file. This will help him decide when to reset them.
 
 If each Koffee selection is a different price, then the Base Koffee price file will morph into a file that contains the price for each selection.
+
+Limit the length of notes to 255 characters. Don't know how to warn Leo that he is approaching the limit in a console app. Looks like truncation is the final solution.
