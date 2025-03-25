@@ -29,10 +29,10 @@ These diagrams may change during implementation.
 
 ## Buying a Koffee
 
-![image](https://github.com/user-attachments/assets/72aceae7-38f9-4a89-92ee-bab07f550ee0)
+![image](https://github.com/user-attachments/assets/86d62d6c-a826-4379-9334-2dfa871fbb82)
 
 
-Leo can set the base price for a cup of coffee when he makes the first purchase or use the system default. The app defaults to a count of one cup, unless Leo enters another value. The app creates the Koffee object and passes it to the File handler to be written to the datastore.
+The app defaults to a count of one cup. The app creates the Koffee object and passes it to the File handler to be written to the datastore.
 
 ## List Koffee Count
 
