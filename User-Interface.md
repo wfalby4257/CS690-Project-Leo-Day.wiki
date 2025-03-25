@@ -19,6 +19,15 @@ Select one of the following actions:
 
 The following message is displayed when **Buy a Koffee** is selected. The main menu is displayed after this message.
 
+[Prompt]
+
+Make a selection:
+* Americano
+* Cappuccino
+* DoubleDouble
+* Expresso
+* Latte
+
 [System response]
 
 You bought a Koffee for $xx.xx.
@@ -36,6 +45,12 @@ Enter range in number of days: n
 Number of Koffees purchased in last n days: x
 
 Total money spent:                          $xx.xx
+
+If the file is empty or Leo has not made any purchases in the last n days, the following message is displayed.
+
+[System response]
+
+You have not made any Koffee purchases in the last n days.
 
 ## Set a Reminder
 
@@ -75,7 +90,11 @@ Select Reminders to list:
 * Next
 * All
 
-If Next is selected, the reminder closes to the current date is displayed. If All is selected, all future reminders are displayed.
+If Next is selected, the reminder closes to the current date is displayed. If All is selected, all future reminders are displayed. If the file is empty, the following message is displayed.
+
+[System response]
+
+There are no reminders to display.
 
 ## List Log Entries
 
@@ -84,6 +103,12 @@ The following messages are displayed when **List Log entries** is selected. The 
 [System response]
 
 All log entries are displayed.
+
+If the file is empty, the following message is displayed.
+
+[System response]
+
+There are no log entries to display.
 
 ## Set Base Koffee Price
 
@@ -101,13 +126,33 @@ Base price $xx.xx saved.
 
 The following messages are displayed when **Reset files** is selected. The main menu is displayed after these messages.
 
+[Prompt]
+
 Select one of the following options:
 * All
 * Log entries
 * Reminders
+* Koffee
 
-If All is selected, both log entry and reminder files are deleted. If Log entries is selected, only the log file is deleted. If Reminders is selected, 
-only the reminder file is deleted.
+If All is selected, all files are deleted. If Log entries is selected, only the log file is deleted. If Reminders is selected, 
+only the reminder file is deleted. If Koffee is selected, only the Koffee file is deleted. The app is silent if a file is not found.
+
+A warning message is displayed before a file is deleted. If All is selected, the following message is displayed.
+
+[System response]
+
+Do you want to delete all files? Reply Yes to delete. Reply No to keep files.
+
+If a single file is selected, the following message is displayed.
+
+[System response]
+
+Do you want to delete _name_ file? Reply Yes to delete. Reply No to keep file. 
+
+Where _name_ is one of the following:
+* Log
+* Reminder
+* Koffee.
 
 ## Exit
 
