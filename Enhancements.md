@@ -4,6 +4,6 @@ When Leo makes a purchase, the app defaults to a single cup of Koffee. If Leo bu
 
 Leo may want a breakdown of the types of Koffee he has purchased. The List Koffee count menu item would need to change to add that ability.
 
-Leo may want to know how much entries are in each file. This will help him decide when to reset them.
+Leo may want to know how many entries are in each file. This will help him decide when to reset them.
 
 If each Koffee selection is a different price, then the Base Koffee price file will morph into a file that contains the price for each selection.
