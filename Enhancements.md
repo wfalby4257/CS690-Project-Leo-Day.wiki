@@ -1,4 +1,4 @@
-This page will grow as development proceeds.
+This page will change as the design is refined and development proceeds. I want to capture as many as possible now. Some may make it into the initial implementation.
 
 When Leo makes a purchase, the app defaults to a single cup of Koffee. If Leo buys more than one cup of Koffee, he has to make multiple purchases. It might be preferable to enable Leo to say how many cups he wants to purchase. One issue is Koffee selection. This makes sense if all the cups are the same. If not, then Leo must make individual purchases. History will tell us if this is a viable enhancement.
 
