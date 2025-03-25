@@ -6,7 +6,7 @@ The app manages four files. One for the base Koffee price. One for the Koffee pu
 
 xx.xx
 
-A string representing the price for a cup of Koffee. A simplifying assumption that all Koffee selections are the same price.
+A string representing the price for a cup of Koffee. A simplifying assumption is that all Koffee selections are the same price.
 
 ## Koffee Purchases File
 
