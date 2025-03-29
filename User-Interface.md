@@ -21,12 +21,12 @@ The following message is displayed when **Buy a Koffee** is selected. The main m
 
 [Prompt]
 
-Make a selection:
-* Americano
-* Cappuccino
-* DoubleDouble
-* Expresso
-* Latte
+Make a selection (use the number):
+* 1 Americano
+* 2 Cappuccino
+* 3 DoubleDouble
+* 4 Expresso
+* 5 Latte
 
 [System response]
 
@@ -54,7 +54,7 @@ You have not made any Koffee purchases in the last n days.
 
 ## Set a Reminder
 
-The following messages are displayed when **Set a Reminder** is selected. The main menu is displayed after these messages. You need not enter a value for recurrence count or add a note. The count defaults to one. You can have an empty note. Just press enter to bypass entering these values.
+The following messages are displayed when **Set a Reminder** is selected. The main menu is displayed after these messages. You need not enter a value for recurrence count, alert interval or add a note. The count defaults to one. The default is no alert interval. You can have an empty note. Just press enter to bypass entering these values. The alert interval alerts you to an upcoming reminder.
 
 [Prompt]
 
@@ -63,6 +63,8 @@ Enter Reminder date:
 Enter Reminder time:
 
 Enter recurrence count:
+
+Enter alert interval (integer in days):
 
 Add a Note:
 
@@ -86,9 +88,9 @@ Log entry saved.
 
 The following messages are displayed when **List Reminders** is selected. The main menu is displayed after these messages.
 
-Select Reminders to list:
-* Next
-* All
+Select Reminders to list (use the number):
+* 1 Next
+* 2 All
 
 If Next is selected, the reminder closes to the current date is displayed. If All is selected, all future reminders are displayed. If the file is empty, the following message is displayed.
 
@@ -128,11 +130,11 @@ The following messages are displayed when **Reset files** is selected. The main 
 
 [Prompt]
 
-Select one of the following options:
-* All
-* Log entries
-* Reminders
-* Koffee
+Select one of the following options (use the number):
+* 1 All
+* 2 Log entries
+* 3 Reminders
+* 4 Koffee
 
 If All is selected, all files are deleted. If Log entries is selected, only the log file is deleted. If Reminders is selected, 
 only the reminder file is deleted. If Koffee is selected, only the Koffee file is deleted. The app is silent if a file is not found.
