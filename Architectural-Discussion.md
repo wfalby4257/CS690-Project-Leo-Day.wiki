@@ -19,3 +19,9 @@ Users sign on to an application for a number of reasons. Protecting the applicat
 After that preamble, I've chosen not to implement a sign-on to the application. My thinking is that this app will run on a mobile device, Leo's cell phone. The app is secured in the manner used by Leo to access his phone.
 
 A fair question is: What does this do to the object model? What is the originating object that other objects stem from? In this instance, the app is the originating object. The object diagram will show this in more detail.
+
+# Learning
+
+The architecture and design documents are learning tools. When new developers are brought on to the team, they should start with these documents. They provide both the high level and detailed view of the system. They are not one and done documents. I've already mentioned that the architecture document should not change much. The design document has more opportunity for change. Developers may have an "a ha" moment when writing the code and devise a much better approach to an aspect of the problem. The design document must be updated. The updates benefit future developers and current team members. The current team may see how this new approach can be used in other portions of the system.
+
+New team members should read, consider and question these documents to ensure they have a solid understanding of the system before making any changes. I can tell you from experience what happens when this learning has not taken place and updates are made. The outcomes are not pretty!
