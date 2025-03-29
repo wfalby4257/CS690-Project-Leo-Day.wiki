@@ -2,18 +2,18 @@
 
 The Prototype shows a Graphical User Interface (GUI). We will implement a console application. That interface will resemble what is shown below. Even that may change as implementation proceeds. Certain portions of this display are due to the tool used to create this Wiki page. For instance, lists show as bullet points. They will not be bullet points in the implementation.
 
-Select one of the following actions:
-* Buy a Koffee
-* Get Koffee count
-* Set a Reminder
-* Create a Log entry
+Select one of the following actions (use the number):
+* 1 Buy a Koffee
+* 2 Get Koffee count
+* 3 Set a Reminder
+* 4 Create a Log entry
 *
-* List Reminders
-* List Log entries
-* Set base Koffee price
-* Reset files
+* 5 List Reminders
+* 6 List Log entries
+* 7 Set base Koffee price
+* 8 Reset files
 *
-* Exit
+* 99 Exit
 
 ## Buy a Koffee
 
