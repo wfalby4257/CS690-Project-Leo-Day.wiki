@@ -10,7 +10,7 @@ A string representing the price for a cup of Koffee. A simplifying assumption is
 
 ## Koffee Purchases File
 
-price, count, day number, purchase date/time, type;
+purchase date/time, price, count, type, day number;
 
 ## Reminder File
 
