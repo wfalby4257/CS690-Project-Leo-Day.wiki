@@ -1,6 +1,6 @@
 # File Formats
 
-The app manages four files. One for the base Koffee price. One for the Koffee purchases. Another for the Reminders. And another for the Log entries. All files will contain only strings. Each entry in the file is terminated by a semicolon. The spaces separating the items are for readability and will not be in the file.
+The app manages four files. One for the base Koffee price. One for the Koffee purchases. Another for the Reminders. And another for the Log entries. All files will contain only strings. Each "record" in the file is terminated by a semicolon. A "record" is a single Koffee purchase, a single reminder or a single log entry. The spaces separating the items are for readability and will not be in the file.
 
 ## Base Koffee price
 
