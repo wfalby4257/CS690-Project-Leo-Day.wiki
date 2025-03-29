@@ -1,6 +1,6 @@
-# Class Diagrams
+# Class Diagram
 
-The class diagrams show one view of the system, the object view. These diagrams are subject to change as implementation proceeds. You must forgive my lack of artistry in creating the class diagrams. My inability to create stunning diagrams has never been an impediment to my creating good design documents. There is a single KoffeeKount object but many Koffee, Reminder and Log objects.
+The class diagram shows one view of the system, the object view. This diagram is subject to change as implementation proceeds. You must forgive my lack of artistry in creating the class diagram. My inability to create a stunning diagram has never been an impediment to my creating good design documents. There is a single KoffeeKount object but many Koffee, Reminder and Log objects.
 
 ![image](https://github.com/user-attachments/assets/19102aff-51ca-46f6-b6db-18d15c3303ec)
 
