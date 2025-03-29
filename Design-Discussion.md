@@ -1,8 +1,8 @@
 # Class Diagrams
 
-The class diagrams show one view of the system, the object view. These diagrams are subject to change as implementation proceeds. You must forgive my lack of artistry in creating the class diagrams. My inability to create stunning diagrams has never been an impediment to my creating good design documents.
+The class diagrams show one view of the system, the object view. These diagrams are subject to change as implementation proceeds. You must forgive my lack of artistry in creating the class diagrams. My inability to create stunning diagrams has never been an impediment to my creating good design documents. There is a single KoffeeKount object but many Koffee, Reminder and Log objects.
 
-![image](https://github.com/user-attachments/assets/dc006277-2d5e-4d53-b9a2-d1ee2e0b26c2)
+![image](https://github.com/user-attachments/assets/19102aff-51ca-46f6-b6db-18d15c3303ec)
 
 
 As mentioned in the Architecture discussion, the app, KoffeeKount, is the originating object. A brief description of the attributes and methods of the other classes of this app follows.
