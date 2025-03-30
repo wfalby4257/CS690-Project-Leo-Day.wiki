@@ -1,6 +1,6 @@
 # Overview
 
-The Prototype shows a Graphical User Interface (GUI). We will implement a console application. That interface will resemble what is shown below. Even that may change as implementation proceeds. Certain portions of this display are due to the tool used to create this Wiki page. For instance, lists show as bullet points. They will not be bullet points in the implementation.
+The Prototype shows a Graphical User Interface (GUI). We will implement a console application. That interface will resemble what is shown below. Even that may change as implementation proceeds. Certain portions of this display are due to the tool used to create this Wiki page. For instance, lists show as bullet points. They will not be bullet points in the implementation. Also, in the initial implementation, numbers are used for selection from an options list. That will change to use the cursor selection as demonstrated in the lecture 10 example.
 
 Select one of the following actions (use the number):
 * 1 Buy a Koffee
