@@ -11,3 +11,5 @@ This page will change as the design is refined and development proceeds. I want 
 1. Limit the length of notes to 255 characters. Don't know how to warn Leo that he is approaching the limit in a console app. Looks like truncation is the final solution. Update Prompt to say what the limit is. Provide System response if note is truncated.
 
 1. Store data securely. Look to encryption.
+
+1. The file containing the base Koffee price should contain the types of Koffee available and their price. This would allow changes to the order, the types and prices without program changes.
