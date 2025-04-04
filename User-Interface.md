@@ -44,8 +44,6 @@ Enter range in number of days: n
 
 Number of Koffees purchased in last n days: x
 
-Total money spent:                          $xx.xx
-
 If the file is empty or Leo has not made any purchases in the last n days, the following message is displayed.
 
 [System response]
