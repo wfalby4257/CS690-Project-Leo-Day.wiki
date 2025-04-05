@@ -86,11 +86,9 @@ Log entry saved.
 
 The following messages are displayed when **List Reminders** is selected. The main menu is displayed after these messages.
 
-Select Reminders to list (use the number):
-* 1 Next
-* 2 All
+All reminder entries are displayed.
 
-If Next is selected, the reminder closes to the current date is displayed. If All is selected, all future reminders are displayed. If the file is empty, the following message is displayed.
+If the file is empty, the following message is displayed.
 
 [System response]
 
