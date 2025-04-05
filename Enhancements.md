@@ -13,3 +13,7 @@ This page will change as the design is refined and development proceeds. I want 
 1. Store data securely. Look to encryption.
 
 1. The file containing the base Koffee price should contain the types of Koffee available and their price. This would allow changes to the order, the types and prices without program changes.
+
+1. Ensure reminder date and time are in the future.
+
+1. Should be able to display the reminder closest in time to the present.
