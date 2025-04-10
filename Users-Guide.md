@@ -6,7 +6,11 @@ Leo can set reminders to perform a task, attend an event or any other thing he w
 
 Leo can add notes to a log. Think of it as a mini diary. He can keep track of this thoughts.
 
-Additionally, there are housekeeping functions Leo can perform to keep the application running smoothly.
+Additionally, Leo can display all of his reminders and notes. There are housekeeping functions Leo can perform to keep the application running smoothly.
+
+# Main Menu
+
+The main menu is shown below. Enter the number of the function you want to perform. An invalid entry returns you to this menu.
 
 Select one of the following actions (use the number):
 * 1 Buy a Koffee
@@ -21,11 +25,9 @@ Select one of the following actions (use the number):
 *
 * 99 Exit
 
-## Buy a Koffee
+# Buy a Koffee
 
-The following message is displayed when **Buy a Koffee** is selected. The main menu is displayed after this message.
-
-[Prompt]
+The following selection list is displayed when **Buy a Koffee** is selected. An invalid selection returns you to this menu. The main menu is displayed after you complete your selection.
 
 Make a selection (use the number):
 * 1 Americano
@@ -34,33 +36,29 @@ Make a selection (use the number):
 * 4 Expresso
 * 5 Latte
 
-[System response]
+The following message is displayed when you have made a selection, where nnnn is the selected Koffee and xx.xx is the price.
 
-You bought a Koffee for $xx.xx.
+You bought a nnnn Koffee for xx.xx.
 
-## Get Koffee Count
+# Get Koffee Count
 
-The following messages are displayed when **Get Koffee count** is selected. The main menu is displayed after these messages.
-
-[Prompt]
+The following prompt is displayed when **Get Koffee count** is selected. Enter a number of days in the past you want searched for Koffee purchases. An invalid entry displays the prompt again. The main menu is displayed after these messages.
 
 Enter range in number of days: n
 
-[System response]
+If Koffees have been purchased during the entered time period, the following message is displayed.
 
 Number of Koffees purchased in last n days: x
 
 If the file is empty or Leo has not made any purchases in the last n days, the following message is displayed.
 
-[System response]
-
 You have not made any Koffee purchases in the last n days.
 
-## Set a Reminder
+# Set a Reminder
 
-The following messages are displayed when **Set a Reminder** is selected. The main menu is displayed after these messages. You need not enter a value for recurrence count, alert interval or add a note. The count defaults to one. The default is no alert interval. You can have an empty note. Just press enter to bypass entering these values. The alert interval alerts you to an upcoming reminder.
+The following series of prompts are displayed when **Set a Reminder** is selected. The main menu is displayed after these messages. You need not enter a value for recurrence count, alert interval or add a note. The count defaults to one. The default is no alert interval. You can have an empty note. Just press enter to bypass entering these values. 
 
-[Prompt]
+The alert interval alerts you to an upcoming reminder.
 
 Enter Reminder date:
 
@@ -72,65 +70,49 @@ Enter alert interval (integer in days):
 
 Add a Note:
 
-[System response]
+The following message is displayed when setting a reminder is successful.
 
 Reminder set for _date_ at _time_.
 
-## Create a Log Entry
+# Create a Log Entry
 
-The following messages are displayed when **Create a Log entry** is selected. The main menu is displayed after these messages. The log entry is not saved if nothing is entered.
-
-[Prompt]
+The following prompt is displayed when **Create a Log entry** is selected. The main menu is displayed after these messages. The log entry is not saved if nothing is entered.
 
 Enter Log entry.
 
-[System response]
+The following message is displayed when creating a log entry is successful.
 
 Log entry saved.
 
-## List Reminders
+# List Reminders
 
-The following messages are displayed when **List Reminders** is selected. The main menu is displayed after these messages.
-
-All reminder entries are displayed.
+All reminder entries are displayed when **List Reminders** is selected. The main menu is displayed after these messages.
 
 If the file is empty, the following message is displayed.
-
-[System response]
 
 There are no reminders to display.
 
-## List Log Entries
+# List Log Entries
 
-The following messages are displayed when **List Log entries** is selected. The main menu is displayed after these messages.
-
-[System response]
-
-All log entries are displayed.
+All log entries are displayed when **List Log entries** is selected. The main menu is displayed after these messages.
 
 If the file is empty, the following message is displayed.
 
-[System response]
-
 There are no log entries to display.
 
-## Set Base Koffee Price
+# Set Base Koffee Price
 
-The following messages are displayed when **Set Base Koffee price** is selected. The main menu is displayed after these messages.
+The following prompt is displayed when **Set Base Koffee price** is selected. You enter a price in dollars and cents. The main menu is displayed after these messages.
 
-[Prompt]
+Enter base Koffee price:  xx.xx
 
-Enter base Koffee price:  $xx.xx
+The application displays the following message when setting the base price is successful.
 
-[System response]
+Base price xx.xx saved.
 
-Base price $xx.xx saved.
+# Reset Files
 
-## Reset Files
-
-The following messages are displayed when **Reset files** is selected. The main menu is displayed after these messages.
-
-[Prompt]
+The following selection list is displayed when **Reset files** is selected. The main menu is displayed after these messages.
 
 Select one of the following options (use the number):
 * 1 All
@@ -158,10 +140,8 @@ Where _name_ is one of the following:
 * Reminder
 * Koffee.
 
-## Exit
+# Exit
 
-The following message is displayed when **Exit** is selected.
-
-[System response]
+The following message is displayed when **Exit** is selected. This terminates the application.
 
 Leo has left the building!
