@@ -62,7 +62,7 @@ The alert interval alerts you to an upcoming reminder.
 
 Enter Reminder trigger date (MM/DD/YYYY):
 
-Enter Reminder trigger time (HH:MM AM/PM:
+Enter Reminder trigger time (HH:MM AM/PM):
 
 Enter recurrence count (optional):
 
@@ -76,7 +76,7 @@ Reminder set for _date_ at _time_.
 
 # Create a Log Entry
 
-The following prompt is displayed when **Create a Log entry** is selected. The main menu is displayed after these messages. The log entry is not saved if nothing is entered.
+The following prompt is displayed when **Create a Log entry** is selected. You type the content of the log message after the prompt message. The log entry is not saved if nothing is entered. The main menu is displayed after these messages. 
 
 Enter Log entry.
 
