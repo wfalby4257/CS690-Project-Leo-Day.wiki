@@ -60,15 +60,15 @@ The following series of prompts are displayed when **Set a Reminder** is selecte
 
 The alert interval alerts you to an upcoming reminder.
 
-Enter Reminder date:
+Enter Reminder trigger date (MM/DD/YYYY):
 
-Enter Reminder time:
+Enter Reminder trigger time (HH:MM AM/PM:
 
-Enter recurrence count:
+Enter recurrence count (optional):
 
-Enter alert interval (integer in days):
+Enter alert interval (optional):
 
-Add a Note:
+Add a reminder note (optional):
 
 The following message is displayed when setting a reminder is successful.
 
@@ -114,7 +114,7 @@ Base price xx.xx saved.
 
 The following selection list is displayed when **Reset files** is selected. The main menu is displayed after these messages.
 
-Select one of the following options (use the number):
+Make a selection (use the number). Enter Exit to terminate.
 * 1 All
 * 2 Log entries
 * 3 Reminders
@@ -125,15 +125,11 @@ only the reminder file is deleted. If Koffee is selected, only the Koffee file i
 
 A warning message is displayed before a file is deleted. If All is selected, the following message is displayed.
 
-[System response]
-
 Do you want to delete all files? Reply Yes to delete. Reply No to keep files.
 
 If a single file is selected, the following message is displayed.
 
-[System response]
-
-Do you want to delete _name_ file? Reply Yes to delete. Reply No to keep file. 
+Do you want to delete _name_ file? Reply Y or N. 
 
 Where _name_ is one of the following:
 * Log
