@@ -2,20 +2,22 @@ The intended audience for this document is a person responsible for installing s
 
 ## Download the product
 
-Go to the latest release
+* Go to the latest release
 
-Download the file: KoffeeKount.zip
+* * https://github.com/wfalby4257/CS690-Project-Leo-Day/releases
 
-Unzip it into a directory of your choice.
+* Download the file: KoffeeKount.zip
+
+* Unzip it into a directory of your choice.
 
 ## Executing the application
 
-Ensure .net runtime has been installed.
+* Ensure .net runtime has been installed.
 
-Go to the directory where the unzipped files exist.
+* Go to the directory where the unzipped files exist.
 
-Run the following command:
+* Run the following command:
 
-dotnet KoffeeKount
+* * dotnet KoffeeKount
 
 Refer to the Users Guide for complete information on running this application.
