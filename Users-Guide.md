@@ -56,15 +56,17 @@ You have not made any Koffee purchases in the last n days.
 
 # Set a Reminder
 
-The following series of prompts are displayed when **Set a Reminder** is selected. The main menu is displayed after these messages. You need not enter a value for recurrence count, alert interval or add a note. The count defaults to one. The default is no alert interval. You can have an empty note. Just press enter to bypass entering these values. 
+The following series of prompts are displayed when **Set a Reminder** is selected. The main menu is displayed after these messages. You need not enter a value for the alert interval or add a note. The default is no alert interval. You can have an empty note. Just press enter to bypass entering these values. 
 
 The alert interval alerts you to an upcoming reminder.
+
+Enter Reminder title:
+
+Give your reminder a title. Such as Doctor's Appt or Go to the gym.
 
 Enter Reminder trigger date (MM/DD/YYYY):
 
 Enter Reminder trigger time (HH:MM AM/PM):
-
-Enter recurrence count (optional):
 
 Enter alert interval (optional):
 
@@ -72,7 +74,7 @@ Add a reminder note (optional):
 
 The following message is displayed when setting a reminder is successful.
 
-Reminder set for _date_ at _time_.
+Reminder: _title_ set for _date_ at _time_.
 
 # Create a Log Entry
 
