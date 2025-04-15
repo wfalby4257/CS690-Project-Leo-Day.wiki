@@ -6,7 +6,7 @@ The intended audience for this document is a person responsible for installing s
 
 * * https://github.com/wfalby4257/CS690-Project-Leo-Day/releases
 
-* Download the file: KoffeeKount.zip
+* Download the file: KoffeeKount_V120.zip
 
 * Unzip it into a directory of your choice.
 
