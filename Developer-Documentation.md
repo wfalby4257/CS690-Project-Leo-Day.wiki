@@ -1,6 +1,14 @@
 # Developer Documentation
 
-This document describes the steps you need to perform and the tools you need to install in order to make changes to the application.
+This document gives an overview of the files that make up the application and describes the steps you need to perform and the tools you need to install in order to make changes to the application.
+
+## Files
+
+* The `Program.cs` file is the main driver of the application. It displays the main menu and creates instances of the other application objects.
+* The `Domain.cs` file contains the class definitions for the data objects.
+* The `KoffeeUI.cs` and `ReminderUI.cs` files control the user interface for displaying Koffee purchases and setting Reminders.
+* The `KoffeeFileHandler.cs`, `LogFileHanlder.cs` and `ReminderFileHandler.cs` perform all functions related to file handling. 
+* The `KoffeePrice.txt` file contains the default price for a cup of Koffee.
 
 ## SDK and Tools
 
