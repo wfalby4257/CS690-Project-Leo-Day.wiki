@@ -9,6 +9,7 @@ This document gives an overview of the files that make up the application and de
 * The `KoffeeUI.cs` and `ReminderUI.cs` files control the user interface for displaying Koffee purchasing and setting Reminders.
 * The `KoffeeFileHandler.cs`, `LogFileHanlder.cs` and `ReminderFileHandler.cs` perform all functions related to file handling. 
 * The `KoffeePrice.txt` file contains the default price for a cup of Koffee. It can be updated via the application. This file is installed as part of the application.
+* The `UnitTest1.cs` file contains tests for the file handlers. They cover writing to the various files and deleting those files.
 
 ## SDK and Tools
 
