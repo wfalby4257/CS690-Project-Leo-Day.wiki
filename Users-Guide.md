@@ -38,21 +38,21 @@ Make a selection (use the number):
 
 The following message is displayed when you have made a selection, where nnnn is the selected Koffee and xx.xx is the price.
 
-You bought a nnnn Koffee for xx.xx.
+`You bought a nnnn Koffee for xx.xx.`
 
 # Get Koffee Count
 
 The following prompt is displayed when **Get Koffee count** is selected. Enter a number of days in the past you want searched for Koffee purchases. An invalid entry displays the prompt again. The main menu is displayed after these messages.
 
-Enter range in number of days: n
+`Enter range in number of days: n`
 
 If Koffees have been purchased during the entered time period, the following message is displayed.
 
-Number of Koffees purchased in last n days: x
+`Number of Koffees purchased in last n days: x`
 
 If the file is empty or Leo has not made any purchases in the last n days, the following message is displayed.
 
-You have not made any Koffee purchases in the last n days.
+`You have not made any Koffee purchases in the last n days.`
 
 # Set a Reminder
 
@@ -60,31 +60,31 @@ The following series of prompts are displayed when **Set a Reminder** is selecte
 
 The alert interval alerts you to an upcoming reminder.
 
-Enter Reminder title:
+`Enter Reminder title:`
 
 Give your reminder a title. Such as Doctor's Appt or Go to the gym.
 
-Enter Reminder trigger date (MM/DD/YYYY):
+`Enter Reminder trigger date (MM/DD/YYYY):`
 
-Enter Reminder trigger time (HH:MM AM/PM):
+`Enter Reminder trigger time (HH:MM AM/PM):`
 
-Enter alert interval (optional):
+`Enter alert interval (optional):`
 
-Add a reminder note (optional):
+`Add a reminder note (optional):`
 
 The following message is displayed when setting a reminder is successful.
 
-Reminder: _title_ set for _date_ at _time_.
+`Reminder: _title_ set for _date_ at _time_.`
 
 # Create a Log Entry
 
 The following prompt is displayed when **Create a Log entry** is selected. You type the content of the log message after the prompt message. The log entry is not saved if nothing is entered. The main menu is displayed after these messages. 
 
-Enter Log entry.
+`Enter Log entry.`
 
 The following message is displayed when creating a log entry is successful.
 
-Log entry saved.
+`Log entry saved.`
 
 # List Reminders
 
@@ -92,7 +92,7 @@ All reminder entries are displayed when **List Reminders** is selected. The main
 
 If the file is empty, the following message is displayed.
 
-There are no reminders to display.
+`There are no reminders to display.`
 
 # List Log Entries
 
@@ -100,17 +100,17 @@ All log entries are displayed when **List Log entries** is selected. The main me
 
 If the file is empty, the following message is displayed.
 
-There are no log entries to display.
+`There are no log entries to display.`
 
 # Set Base Koffee Price
 
 The following prompt is displayed when **Set Base Koffee price** is selected. You enter a price in dollars and cents. The main menu is displayed after these messages.
 
-Enter base Koffee price:  xx.xx
+`Enter base Koffee price:  xx.xx`
 
 The application displays the following message when setting the base price is successful.
 
-Base price xx.xx saved.
+`Base price xx.xx saved.`
 
 # Reset Files
 
@@ -127,11 +127,11 @@ only the reminder file is deleted. If Koffee is selected, only the Koffee file i
 
 A warning message is displayed before a file is deleted. If All is selected, the following message is displayed.
 
-Do you want to delete all files? Reply Yes to delete. Reply No to keep files.
+`Do you want to delete all files? Reply Yes to delete. Reply No to keep files.`
 
 If a single file is selected, the following message is displayed.
 
-Do you want to delete _name_ file? Reply Y or N. 
+`Do you want to delete _name_ file? Reply Y or N.` 
 
 Where _name_ is one of the following:
 * Log
@@ -142,4 +142,4 @@ Where _name_ is one of the following:
 
 The following message is displayed when **Exit** is selected. This terminates the application.
 
-Leo has left the building!
+`Leo has left the building!`
