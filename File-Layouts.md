@@ -12,9 +12,13 @@ A string representing the price for a cup of Koffee. A simplifying assumption is
 
 purchase date/time, price, count, type, day number;
 
+Where `count` is the number of Koffees purchased. And `day number` is a number representing the sequential count of the day with January 1st being number 1. This simplifies determining how many Koffees have been purchased in the last number of days.
+
 ## Reminder File
 
-added date/time, trigger date, trigger time, recurrence count, alert interval, note;
+added date/time, title, trigger date, trigger time, alert interval, note;
+
+Where `title` is a meaningful note for this Reminder. For example, a title might be "Doctor's Appointment."
 
 ## Log File
 
